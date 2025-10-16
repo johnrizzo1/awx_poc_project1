@@ -1,0 +1,6 @@
+- name: Goodbye World Sample
+  hosts: all
+  tasks:
+    - name: Goodbye Message
+      debug:
+        msg: "Goodbye World!"
